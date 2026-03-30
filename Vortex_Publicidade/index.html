@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-bt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Vortex Publicidade</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <header>
+        <div class="topo-esquerda"><i class="bi bi-rocket-takeoff-fill"></i></div>
+
+        <ul>
+            <li><a href="index.html#inicio">Home</a></li>
+            <li><a href="index.html#servicos">Serviços</a></li>
+            <li><a href="index.html#sobre-nos">Sobre Nós</a></li>
+        </ul>
+
+        <a href="">
+            <div class="fale-conosco">Fale Conosco</div>
+        </a>
+    </header>
+
+    <section class="inicio" id="inicio">
+        <div class="card-contato">
+            <span class="titulo-contato">Contato</span>
+
+            <form>
+                <input type="text" placeholder="*Nome">
+                <input type="text" placeholder="*CPF/CNPJ">
+                <input type="email" placeholder="*Email">
+                <input type="number" placeholder="*Telefone">
+                <textarea placeholder="Envie sua mensagem"></textarea>
+            </form>
+
+            <button type="submit"
+                onclick="alert('Dados enviados com sucesso! Aguarde um retorno da nossa equipe')">Enviar</button>
+            <button type="reset" onclick="alert('Dados limpos com sucesso!')">Limpar</button>
+        </div>
+    </section>
+
+    <section class="servicos" id="servicos">
+        <div class="titulo-servicos"><span class="divisoria"></span><br>Nossos Serviços</div>
+
+        <div class="menu-servicos">
+            <div class="servico-uni">
+                <a class="botao-servicos" onclick="gestao()"><i class="bi bi-reception-4"></i></a> <label>Gestão de
+                    <br>Redes Sociais</label>
+            </div>
+
+            <div class="servico-uni">
+                <a class="botao-servicos" onclick="trafego()"></a> <label>Tráfego Pago</label>
+            </div>
+
+            <div class="servico-uni">
+                <a class="botao-servicos" onclick="seo()"></a> <label>SEO</label>
+            </div>
+        </div>
+
+
+        <div id="card-info" class="card-info" style="display: none;">
+            <p class="gestao-p" id="gestao-p" style="display: none;">
+                <span class="titulo-card">Gestão de Redes Sociais</span>
+
+                <span class="botao-fechar"><a onclick="fechar()">X</a></span> <br>
+
+                Gestão de redes sociais é mais do que apenas postar conteúdo: é transformar presença digital em
+                resultados reais. Nossa agência planeja, cria e publica conteúdos estratégicos que fortalecem sua marca,
+                aumentam o engajamento e aproximam sua empresa do público certo.
+            </p>
+
+            <p class="trafego-p" id="trafego-p" style="display: none;">
+                <span class="titulo-card">Tráfego Pago</span>
+
+                <span class="botao-fechar"><a onclick="fechar()">X</a></span> <br>
+
+                O tráfego pago é a forma mais rápida de colocar sua empresa na frente das pessoas certas na internet.
+                Nossa agência cria e gerencia campanhas estratégicas de anúncios para atrair clientes qualificados,
+                aumentar suas vendas e acelerar o crescimento do seu negócio.
+            </p>
+
+
+            <p class="seo-p" id="seo-p" style="display: none;">
+                <span class="titulo-card">SEO</span>
+
+                <span class="botao-fechar"><a onclick="fechar()">X</a></span> <br>
+
+                O SEO é a estratégia que coloca sua empresa entre os primeiros resultados de busca, aumentando a
+                visibilidade e atraindo clientes de forma orgânica. Nossa agência otimiza seu site com técnicas
+                eficientes para que mais pessoas encontrem sua marca no momento certo.
+            </p>
+        </div>
+    </section>
+
+    <section class="sobre-nos" id="sobre-nos">
+        <div class="div-sobre">
+            <div class="quem-somos">
+                <span class="divisoria"></span> <br> Quem Somos Nós?
+
+                <div class="texto-sobre">
+                    Nossa agência de marketing nasceu com o propósito de ajudar empresas a crescer no ambiente digital.
+                    Acreditamos que cada negócio possui um grande potencial e que, com as estratégias certas, é possível
+                    alcançar mais pessoas, fortalecer a marca e gerar resultados reais. Trabalhamos com criatividade,
+                    planejamento e análise de dados para desenvolver soluções que conectam empresas ao seu público e
+                    transformam presença online em crescimento e oportunidades.
+                </div>
+            </div>
+
+            <div class="div-imagem"><img src="./imagens/marketing.jpg" /></div>
+        </div>
+    </section>
+
+    <script>
+        function gestao() {
+            document.getElementById("card-info").style.display = "flex"
+            document.getElementById("gestao-p").style.display = "block"
+            document.getElementById("trafego-p").style.display = "none"
+            document.getElementById("seo-p").style.display = "none"
+
+        }
+
+        function trafego() {
+            document.getElementById("card-info").style.display = "flex"
+            document.getElementById("gestao-p").style.display = "none"
+            document.getElementById("trafego-p").style.display = "block"
+            document.getElementById("seo-p").style.display = "none"
+        }
+
+        function seo() {
+            document.getElementById("card-info").style.display = "flex"
+            document.getElementById("gestao-p").style.display = "none"
+            document.getElementById("trafego-p").style.display = "none"
+            document.getElementById("seo-p").style.display = "block"
+        }
+
+        function fechar() {
+            document.getElementById("card-info").style.display = "none"
+            document.getElementById("gestao-p").style.display = "none"
+            document.getElementById("trafego-p").style.display = "none"
+            document.getElementById("seo-p").style.display = "none"
+        }
+
+        window.onscroll = function () {
+            const header = document.querySelector('header');
+
+            if (window.scrollY > 350) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled')
+            }
+        }
+    </script>
+</body>
+
+</html>
